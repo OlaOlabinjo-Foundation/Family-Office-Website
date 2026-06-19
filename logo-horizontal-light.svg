@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 96" fill="none" role="img" aria-label="Ola Olabinjo Family Office">
+  <title>Ola Olabinjo Family Office</title>
+  <g transform="translate(8, 0) scale(2)">
+    <circle cx="19" cy="24" r="11" stroke="#B8A06A" stroke-width="1.35"/>
+    <circle cx="29" cy="24" r="11" stroke="#B8A06A" stroke-width="1.35"/>
+    <line x1="11.5" y1="24" x2="19" y2="24" stroke="#B8A06A" stroke-width="1.35" stroke-linecap="round"/>
+    <line x1="29" y1="24" x2="36.5" y2="24" stroke="#B8A06A" stroke-width="1.35" stroke-linecap="round"/>
+  </g>
+  <line x1="112" y1="24" x2="112" y2="72" stroke="#B8A06A" stroke-width="1.5" opacity="0.55"/>
+  <text
+    x="132"
+    y="52"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="36"
+    font-weight="600"
+    letter-spacing="3.5"
+    fill="#1A1A1F"
+  >OLA OLABINJO</text>
+  <text
+    x="133"
+    y="78"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-size="14"
+    font-weight="500"
+    letter-spacing="5.5"
+    fill="#B8A06A"
+  >FAMILY OFFICE</text>
+</svg>

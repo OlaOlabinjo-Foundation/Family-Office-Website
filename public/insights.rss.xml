@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ola Olabinjo Family Office — Insights</title>
+    <link>https://olaolabinjo.com/insights</link>
+    <description>Perspectives on wealth stewardship, governance excellence, and generational legacy.</description>
+    <language>en-gb</language>
+    <atom:link href="https://olaolabinjo.com/insights.rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Structured Philanthropy and Measurable Impact</title>
+      <link>https://olaolabinjo.com/insights/structured-philanthropy-measurable-impact</link>
+      <guid isPermaLink="true">https://olaolabinjo.com/insights/structured-philanthropy-measurable-impact</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Philanthropy without structure becomes reactive charity. Families that formalise giving create impact that outlasts any single grant cycle.</description>
+    </item>
+    <item>
+      <title>African Institutional Stewardship</title>
+      <link>https://olaolabinjo.com/insights/african-institutional-stewardship</link>
+      <guid isPermaLink="true">https://olaolabinjo.com/insights/african-institutional-stewardship</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Africa's next generation of family wealth is maturing into institutional form. The families that succeed will combine entrepreneurial origin with governance discipline.</description>
+    </item>
+    <item>
+      <title>Stewardship Across Generations</title>
+      <link>https://olaolabinjo.com/insights/stewardship-across-generations</link>
+      <guid isPermaLink="true">https://olaolabinjo.com/insights/stewardship-across-generations</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Wealth created through enterprise and discipline deserves structures that protect it beyond any single lifetime.</description>
+    </item>
+    <item>
+      <title>Governance as Institutional Advantage</title>
+      <link>https://olaolabinjo.com/insights/governance-as-institutional-advantage</link>
+      <guid isPermaLink="true">https://olaolabinjo.com/insights/governance-as-institutional-advantage</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Governance is the operating system that converts values into decisions and decisions into accountability.</description>
+    </item>
+    <item>
+      <title>Legacy Beyond Balance Sheets</title>
+      <link>https://olaolabinjo.com/insights/legacy-beyond-balance-sheets</link>
+      <guid isPermaLink="true">https://olaolabinjo.com/insights/legacy-beyond-balance-sheets</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Legacy is the daily expression of what a family believes — in governance, philanthropy, and next-generation preparation.</description>
+    </item>
+  </channel>
+</rss>

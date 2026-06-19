@@ -1,0 +1,13 @@
+/* TEAM */
+Chairman: Otunba Olasunkanmi Sakirudeen Olabinjo
+Family Office: Ola Olabinjo Family Office
+Site: https://olaolabinjo.com
+Foundation: https://www.theolaolabinjofoundation.org
+
+/* THANKS */
+Built with Vue 3, TypeScript, and institutional discretion.
+
+/* SITE */
+Last update: 2026/06
+Standards: HTML5, WCAG 2.1, RSS 2.0
+Location: Lagos, Nigeria / London, United Kingdom

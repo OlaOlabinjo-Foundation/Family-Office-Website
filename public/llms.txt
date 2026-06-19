@@ -1,0 +1,33 @@
+# Ola Olabinjo Family Office
+# https://olaolabinjo.com
+
+> A single family office dedicated to wealth stewardship, governance excellence, and generational legacy. Established 2026. Public website only — no portfolio data, no operational portal access.
+
+## Primary pages
+
+- [Home](https://olaolabinjo.com/): Institutional overview and stewardship principles
+- [The Family Office](https://olaolabinjo.com/family-office): Purpose, history, OOFO Stewardship Standard
+- [Leadership](https://olaolabinjo.com/leadership): Chairman biography and recognition
+- [Governance](https://olaolabinjo.com/governance): Board structure, committees, three lines of defence
+- [Wealth Stewardship](https://olaolabinjo.com/wealth-stewardship): Investment and asset oversight framework
+- [Investment Philosophy](https://olaolabinjo.com/investment-philosophy): Public investment policy summary
+- [Philanthropy](https://olaolabinjo.com/philanthropy): Ola Olabinjo Foundation relationship
+- [Contact](https://olaolabinjo.com/contact): Secure professional enquiries
+
+## Resources
+
+- [Document Centre](https://olaolabinjo.com/resources): Printable institutional publications
+- [Insights](https://olaolabinjo.com/insights): Stewardship, governance, and legacy perspectives
+- [Adviser Engagement](https://olaolabinjo.com/adviser-engagement): Counterparty engagement guidelines
+- [Media Kit](https://olaolabinjo.com/media-kit): Brand assets and boilerplate
+- [Careers](https://olaolabinjo.com/careers): Selective professional opportunities
+
+## Contact
+
+- Email: enquiries@olaolabinjo.com
+- Foundation: https://www.theolaolabinjofoundation.org
+
+## Optional
+
+- [Sitemap](https://olaolabinjo.com/sitemap.xml)
+- [RSS — Insights](https://olaolabinjo.com/insights.rss.xml)
