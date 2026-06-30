@@ -11,7 +11,7 @@ import { homePillars } from '@/data/homePillars'
           <p class="section-label">Explore</p>
           <div class="gold-line mt-4" />
           <h2 id="pillars-gateway-heading" class="heading-section mt-6 text-charcoal">
-            Four pillars of the institution
+            Explore the institution
           </h2>
         </div>
         <p class="max-w-md text-sm leading-relaxed text-slate-light md:text-right">
@@ -27,10 +27,7 @@ import { homePillars } from '@/data/homePillars'
           :to="pillar.path"
           class="pillar-gateway-card reveal-hidden group relative flex min-h-[220px] flex-col rounded-sm border border-border bg-white/70 p-6 backdrop-blur-sm md:min-h-[240px] md:p-8"
         >
-          <span class="text-[0.625rem] font-semibold uppercase tracking-[0.22em] text-gold-muted">
-            {{ pillar.index }}
-          </span>
-          <h3 class="heading-subsection mt-4 text-charcoal transition-colors group-hover:text-forest">
+          <h3 class="heading-subsection text-charcoal transition-colors group-hover:text-forest">
             {{ pillar.title }}
           </h3>
           <p class="mt-3 flex-1 text-sm leading-relaxed text-slate-light">

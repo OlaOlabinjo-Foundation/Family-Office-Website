@@ -56,7 +56,7 @@ export const governanceProfiles: GovernanceProfile[] = [
     category: 'Executive',
     summary:
       'Leads Family Office operations, strategic implementation, investment coordination, Foundation management, and institutional reporting.',
-    photo: '/images/profiles/oriyomi-bernard.svg',
+    photo: '/images/profiles/oriyomi-bernard.jpeg',
   },
   {
     id: 'ayokunle',
@@ -65,6 +65,6 @@ export const governanceProfiles: GovernanceProfile[] = [
     category: 'Committee',
     summary:
       'Provides oversight of portfolio strategy, asset allocation, investment opportunities, and alignment with the Investment Policy Statement.',
-    photo: '/images/profiles/ayokunle-ilesanmi.svg',
+    photo: '/images/profiles/ayokunle-ilesanmi.png',
   },
 ]

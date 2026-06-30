@@ -69,11 +69,10 @@ useScrollReveal(pageRef)
 
         <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           <PillarCard
-            v-for="(item, index) in wealthContent.items"
+            v-for="item in wealthContent.items"
             :key="item.title"
             :title="item.title"
             :description="item.description"
-            :index="index"
             class="reveal-hidden"
           />
         </div>

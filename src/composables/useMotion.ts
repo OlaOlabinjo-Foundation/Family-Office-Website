@@ -157,6 +157,38 @@ export function useHeroAnimation(heroRef: Ref<HTMLElement | null>) {
   })
 }
 
+/** Smooth scroll to in-page anchor targets (accounts for fixed header). */
+export function useHashScroll() {
+  onMounted(() => {
+    const headerOffset = 96
+
+    function scrollToHash(hash: string) {
+      const el = document.querySelector(hash)
+      if (!el) return
+      const top = el.getBoundingClientRect().top + window.scrollY - headerOffset
+      window.scrollTo({ top, behavior: 'smooth' })
+    }
+
+    document.addEventListener('click', (event) => {
+      const link = (event.target as HTMLElement | null)?.closest('a[href^="#"]')
+      if (!(link instanceof HTMLAnchorElement)) return
+
+      const hash = link.getAttribute('href')
+      if (!hash || hash === '#') return
+
+      if (!document.querySelector(hash)) return
+
+      event.preventDefault()
+      scrollToHash(hash)
+      history.replaceState(null, '', hash)
+    })
+
+    if (window.location.hash) {
+      requestAnimationFrame(() => scrollToHash(window.location.hash))
+    }
+  })
+}
+
 /** Animate institutional proof stats when they enter view */
 export function useStatReveal(containerRef: Ref<HTMLElement | null>) {
   onMounted(() => {

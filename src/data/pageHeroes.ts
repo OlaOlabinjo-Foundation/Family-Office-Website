@@ -1,3 +1,8 @@
+export interface PageHeroHighlight {
+  label: string
+  href?: string
+}
+
 export interface PageHeroContent {
   id: string
   eyebrow: string
@@ -5,7 +10,7 @@ export interface PageHeroContent {
   title: string
   description: string
   supportingText?: string
-  highlights?: string[]
+  highlights?: (string | PageHeroHighlight)[]
   layout?: 'centered' | 'split'
   image?: string
   imageAlt?: string
@@ -16,20 +21,24 @@ export interface PageHeroContent {
 export const pageHeroes: Record<string, PageHeroContent> = {
   'family-office': {
     id: 'family-office',
-    eyebrow: 'Pillar One',
+    eyebrow: 'Institution',
     headline: 'The Ola Olabinjo Family Office',
-    title: 'Mission, Vision & Values',
+    title: 'Mission, Vision & Principles',
     description:
       'An institution built to preserve wealth, protect values, and enable continuity across generations — founded on the entrepreneurial achievements of the Olabinjo family.',
     supportingText:
-      'Human driven — placing people, purpose, and generational continuity at the centre of institutional stewardship.',
-    highlights: ['Mission', 'Vision', 'Values'],
+      'Professional governance and stewardship — preserving wealth, protecting values, and supporting future generations.',
+    highlights: [
+      { label: 'Mission', href: '#mission' },
+      { label: 'Vision', href: '#vision' },
+      { label: 'Principles', href: '#principles' },
+    ],
     layout: 'centered',
   },
 
   governance: {
     id: 'governance',
-    eyebrow: 'Pillar Two',
+    eyebrow: 'Governance',
     headline: 'Ola Olabinjo Family Office',
     title: 'Governance',
     description:
@@ -50,7 +59,7 @@ export const pageHeroes: Record<string, PageHeroContent> = {
 
   'wealth-stewardship': {
     id: 'wealth-stewardship',
-    eyebrow: 'Pillar Three',
+    eyebrow: 'Stewardship',
     headline: 'Ola Olabinjo Family Office',
     title: 'Wealth Stewardship',
     description:
@@ -67,7 +76,7 @@ export const pageHeroes: Record<string, PageHeroContent> = {
 
   legacy: {
     id: 'legacy',
-    eyebrow: 'Pillar Four',
+    eyebrow: 'Continuity',
     headline: 'Ola Olabinjo Family Office',
     title: 'Legacy & Continuity',
     description:
@@ -84,7 +93,7 @@ export const pageHeroes: Record<string, PageHeroContent> = {
 
   philanthropy: {
     id: 'philanthropy',
-    eyebrow: 'Pillar Five',
+    eyebrow: 'Philanthropy',
     headline: 'Ola Olabinjo Family Office',
     title: 'Philanthropy',
     description:
@@ -101,7 +110,7 @@ export const pageHeroes: Record<string, PageHeroContent> = {
 
   contact: {
     id: 'contact',
-    eyebrow: 'Pillar Six',
+    eyebrow: 'Engagement',
     headline: 'Ola Olabinjo Family Office',
     title: 'Contact & Engagement',
     description:

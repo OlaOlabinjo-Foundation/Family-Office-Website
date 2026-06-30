@@ -16,7 +16,7 @@ import { familyMotto } from '@/data/approvedContent'
     />
 
     <div class="container-fo relative text-center">
-      <p class="section-label reveal-hidden">Human Driven</p>
+      <p class="section-label reveal-hidden">Institutional Stewardship</p>
       <div class="gold-line reveal-hidden mx-auto mt-4" />
       <h2
         id="editorial-band-heading"

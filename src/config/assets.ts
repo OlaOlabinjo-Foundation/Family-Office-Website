@@ -25,5 +25,7 @@ export const imageAlt = {
   logoFormal: 'Ola Olabinjo Family Office — formal signature',
   chairmanPortrait: 'Otunba Olasunkanmi Sakirudeen Olabinjo, Founder and Chairman',
   chairmanPortraitAlt: 'Otunba Olasunkanmi Sakirudeen Olabinjo — leadership portrait',
+  chairmanStanding: 'Otunba Olasunkanmi Sakirudeen Olabinjo — Founder and Chairman',
+  chairmanCreamSitting: 'Otunba Olasunkanmi Sakirudeen Olabinjo — Founder and Chairman',
   boardroomVisual: 'Boardroom governance session at the Ola Olabinjo Family Office',
 } as const

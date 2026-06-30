@@ -1,11 +1,12 @@
 <script setup lang="ts">
 import { RouterView } from 'vue-router'
 import AppLayout from '@/components/layout/AppLayout.vue'
-import { useLenis } from '@/composables/useMotion'
+import { useLenis, useHashScroll } from '@/composables/useMotion'
 import { useSeo } from '@/composables/useSeo'
 import { useAnalytics } from '@/composables/useAnalytics'
 
 useLenis()
+useHashScroll()
 useSeo()
 useAnalytics()
 </script>

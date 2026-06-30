@@ -5,8 +5,8 @@ import { governanceProfiles, type GovernanceProfile } from '@/data/governancePro
 
 const categoryOrder: GovernanceProfile['category'][] = [
   'Chairman',
-  'Executive',
   'Trustee',
+  'Executive',
   'Committee',
 ]
 

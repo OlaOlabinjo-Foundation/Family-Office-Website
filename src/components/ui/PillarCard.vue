@@ -5,21 +5,19 @@ defineProps<{
   title: string
   description: string
   to?: string
-  index?: number
+  id?: string
 }>()
 </script>
 
 <template>
   <component
     :is="to ? RouterLink : 'div'"
+    :id="id"
     :to="to"
-    class="board-card group block rounded-sm p-6 md:p-8"
+    class="board-card group block scroll-mt-32 rounded-sm p-6 md:p-8"
     :class="to ? 'cursor-pointer' : ''"
   >
-    <span v-if="index !== undefined" class="section-label text-stone">
-      {{ String(index + 1).padStart(2, '0') }}
-    </span>
-    <h3 class="heading-subsection mt-3 text-charcoal transition-colors group-hover:text-forest">
+    <h3 class="heading-subsection text-charcoal transition-colors group-hover:text-forest">
       {{ title }}
     </h3>
     <p class="body-text mt-3">{{ description }}</p>

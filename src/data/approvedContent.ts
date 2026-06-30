@@ -1,6 +1,6 @@
 export const familyMotto = 'Honouring God. Serving Mankind. Preserving Legacy.'
 export const foundationMotto = 'We Have So We Can Share.'
-export const stewardshipPrinciple = 'Building Wealth. Preserving Wealth. Transferring Values.'
+export const stewardshipPrinciple = 'Build Wealth. Preserve Wealth. Transfer Values.'
 
 export const chairman = {
   fullName: 'Otunba Olasunkanmi Sakirudeen Olabinjo',

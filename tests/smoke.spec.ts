@@ -34,8 +34,8 @@ test.describe('Smoke — key content', () => {
   test('homepage hero and investment focus', async ({ page }) => {
     await page.goto('/')
     await expect(page.getByRole('heading', { name: /Ola Olabinjo/i }).first()).toBeVisible()
-    await expect(page.getByText('Human Driven', { exact: true })).toBeVisible()
-    await expect(page.getByRole('heading', { name: 'Four pillars of the institution' })).toBeVisible()
+    await expect(page.getByText('Institutional Stewardship', { exact: true })).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'Explore the institution' })).toBeVisible()
     await expect(page.getByRole('heading', { name: 'Strategic Investment Focus' })).toBeVisible()
   })
 

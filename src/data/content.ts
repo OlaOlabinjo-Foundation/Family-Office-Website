@@ -1,4 +1,9 @@
 import { familyMotto, stewardshipPrinciple } from './approvedContent'
+import {
+  familyOfficeMission,
+  familyOfficeVision,
+  institutionalPrinciples,
+} from './familyOfficeInstitution'
 
 export interface NavItem {
   label: string
@@ -10,7 +15,7 @@ export interface PillarSection {
   id: string
   title: string
   subtitle: string
-  items: { title: string; description: string }[]
+  items: { id?: string; title: string; description: string }[]
 }
 
 export const brand = {
@@ -27,7 +32,7 @@ export const brand = {
 }
 
 export const navigation: NavItem[] = [
-  { label: 'The Family Office', path: '/family-office', description: 'Mission, vision, values — human driven' },
+  { label: 'The Family Office', path: '/family-office', description: 'Mission, vision, principles, and operating model' },
   { label: 'Leadership', path: '/leadership', description: 'Founder and Chairman' },
   { label: 'Governance', path: '/governance', description: 'Structure, policies, and oversight' },
   { label: 'Wealth Stewardship', path: '/wealth-stewardship', description: 'Investment and asset oversight' },
@@ -181,19 +186,19 @@ export const familyOfficeContent: PillarSection = {
   subtitle: 'An institution built to preserve wealth, protect values, and enable continuity across generations.',
   items: [
     {
+      id: 'mission',
       title: 'Mission',
-      description:
-        'To provide unified stewardship of family wealth, strategic assets, and legacy interests — human driven at every level, through disciplined governance, family unity, and long-term thinking.',
+      description: familyOfficeMission,
     },
     {
+      id: 'vision',
       title: 'Vision',
-      description:
-        'A professionally governed African family office operating with global institutional standards, recognised for excellence in wealth preservation and generational continuity.',
+      description: familyOfficeVision,
     },
     {
-      title: 'Values',
-      description:
-        'Integrity, discretion, stewardship, excellence, family unity, and a commitment to positive societal impact through structured philanthropy.',
+      id: 'principles',
+      title: 'Principles',
+      description: `${institutionalPrinciples.join(', ')}.`,
     },
   ],
 }

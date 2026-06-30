@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import FramedImage from '@/components/ui/FramedImage.vue'
-import type { PageHeroContent } from '@/data/pageHeroes'
+import type { PageHeroContent, PageHeroHighlight } from '@/data/pageHeroes'
 
 withDefaults(
   defineProps<{
@@ -10,6 +10,10 @@ withDefaults(
   }>(),
   { compact: true },
 )
+
+function normalizeHighlight(item: string | PageHeroHighlight): PageHeroHighlight {
+  return typeof item === 'string' ? { label: item } : item
+}
 </script>
 
 <template>
@@ -67,12 +71,20 @@ withDefaults(
               class="reveal-hidden mt-8 flex flex-wrap gap-3"
               :class="hero.layout === 'split' ? '' : 'justify-center'"
             >
-              <li
-                v-for="item in hero.highlights"
-                :key="item"
-                class="rounded-full border border-ivory/20 bg-ivory/8 px-4 py-1.5 text-xs uppercase tracking-[0.12em] text-ivory/80"
-              >
-                {{ item }}
+              <li v-for="item in hero.highlights" :key="normalizeHighlight(item).label">
+                <a
+                  v-if="normalizeHighlight(item).href"
+                  :href="normalizeHighlight(item).href"
+                  class="inline-block rounded-full border border-ivory/20 bg-ivory/8 px-4 py-1.5 text-xs uppercase tracking-[0.12em] text-ivory/80 transition-colors hover:border-gold-light/50 hover:bg-ivory/15 hover:text-ivory"
+                >
+                  {{ normalizeHighlight(item).label }}
+                </a>
+                <span
+                  v-else
+                  class="inline-block rounded-full border border-ivory/20 bg-ivory/8 px-4 py-1.5 text-xs uppercase tracking-[0.12em] text-ivory/80"
+                >
+                  {{ normalizeHighlight(item).label }}
+                </span>
               </li>
             </ul>
           </div>
