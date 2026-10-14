@@ -67,4 +67,12 @@ export const governanceProfiles: GovernanceProfile[] = [
       'Provides oversight of portfolio strategy, asset allocation, investment opportunities, and alignment with the Investment Policy Statement.',
     photo: '/images/profiles/ayokunle-ilesanmi.png',
   },
+  {
+    id: 'ajibola-asolo',
+    name: 'Dr Ajibola Asolo',
+    role: 'Legal & Governance Adviser',
+    category: 'Committee',
+    summary:
+      'A Nigerian lawyer and financial markets specialist who provides legal and governance support to the Family Office.',
+  },
 ]

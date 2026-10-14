@@ -14,11 +14,11 @@ He is the Founder and Chairman of the Ola Olabinjo Family Office and currently s
 
 Prior to joining Skystone Capital and Investment, Otunba Olabinjo served as Executive Director at Heritage Bank Plc, where he oversaw key regional and business portfolios. He previously held senior leadership positions at First City Monument Bank (FCMB) and Skye Bank, serving at various times as Head of Corporate Banking and Commercial Banking. Earlier in his career, he was Acting Managing Director and Chief Executive Officer of Law Union and Rock Insurance following its acquisition by Prudent Bank. He also served as Head of the Public Sector Group at Prudent Bank, leading initiatives that supported state governments in strengthening revenue generation and improving internally generated revenue frameworks.
 
-Over the course of his career, Otunba Olabinjo has advised, structured, and arranged financing for major infrastructure and development projects across the oil and gas, power, telecommunications, and consumer goods sectors. Among his notable achievements was helping to raise US$750 million in structured financing for a gas conversion plant project, recognised as the first carbon credit qualifying project in Nigeria. He also played a significant role in providing debt financing solutions during the divestment programmes of Shell and other international oil companies and was a pioneer in reserve-based lending structures that supported marginal field acquisition and development within Nigeria's energy sector.
+Over the course of his career, Otunba Olabinjo has advised, structured, and arranged financing for major infrastructure and development projects across the oil and gas, power, telecommunications, and consumer goods sectors. Among his notable achievements was the structuring of a US$750,000 gas conversion plant project, recognised as the first carbon credit qualifying project in Nigeria. He also played a significant role in providing debt financing solutions during the divestment programmes of Shell and other international oil companies and was a pioneer in reserve-based lending structures that supported marginal field acquisition and development within Nigeria's energy sector.
 
-Beyond executive leadership, he serves on the boards of several organisations. He is a Non-Executive Director of Tulcan Energy and a Director of Treten Networks, a leading cybersecurity company operating across Africa and the United Kingdom. He is also a member of the Presidential Advisory Council on Code Red, supporting environmental sustainability initiatives. Previously, he served as a Non-Executive Director of IHS Towers.
+Beyond executive leadership, he serves on the boards of several organisations. He is a Non-Executive Director of Tulcan Energy, an oil exploration company with offices across Africa, the Middle East, and Europe. He also serves on the board of Harvestfield Limited, the largest agrochemical company in Sub-Saharan Africa, and is a Non-Executive Director of Fagbem Limited, a major downstream oil and gas company. He is a Director of Treten Networks, a leading cybersecurity company operating across Africa and the United Kingdom, and a member of the Presidential Advisory Council on Code Red, supporting environmental sustainability initiatives. Previously, he served as a Non-Executive Director of IHS Towers.
 
-Otunba Olabinjo holds a bachelor's degree in Economics from Obafemi Awolowo University, Ile-Ife, a master's degree in Economics from Lagos State University, and an MBA from Bangor University in the United Kingdom. He is an Associate of the Chartered Institute of Bankers (England and Wales), a Fellow of the Institute of Credit Administration, and a member of the Institute of Directors, London. He has also completed executive programmes in leadership and corporate governance at globally renowned institutions, including Kellogg School of Management and The Wharton School.
+Otunba Olabinjo holds a bachelor's degree in Economics from Obafemi Awolowo University, Ile-Ife, a master's degree in Economics from Lagos State University, and an MBA from Bangor University in the United Kingdom. He is a Fellow of the Chartered Institute of Bankers of Nigeria, an Associate of the Chartered Institute of Bankers (England and Wales), a Fellow of the Institute of Credit Administration, and a member of the Institute of Directors, London. He has also completed executive programmes in leadership and corporate governance at globally renowned institutions, including Kellogg School of Management and The Wharton School.
 
 Guided by strong Christian values and a deep belief in stewardship, Otunba Olabinjo remains committed to building institutions, preserving wealth, developing future generations, and creating a legacy founded on integrity, service, and long-term impact.`,
   quote:
@@ -251,7 +251,7 @@ export const familyOfficeContact = {
     'Enquiries are reviewed by the family office team and responded to within five business days.',
   nigeriaOffice: {
     label: 'Nigeria Correspondence Office',
-    lines: ['6 Saro Close', 'Off Saro Road', 'Ologolo, Lekki', 'Lagos State', 'Nigeria'],
+    lines: ['6 Saro Close', 'Off Karimu Ikotun', 'Lagos State', 'Nigeria'],
   },
   ukOffice: {
     label: 'United Kingdom Correspondence Office',
@@ -265,7 +265,7 @@ export const foundationContact = {
   jurisdiction: `The Ola Olabinjo Foundation operates as an independent charitable and philanthropic organisation committed to advancing sustainable social impact, community development, education, and humanitarian initiatives. The Foundation maintains operational presence in Nigeria and the United Kingdom.`,
   nigeriaOffice: {
     label: 'Nigeria Office',
-    lines: ['6 Saro Close', 'Off Saro Road', 'Ologolo, Lekki', 'Lagos State', 'Nigeria'],
+    lines: ['6 Saro Close', 'Off Karimu Ikotun', 'Lagos State', 'Nigeria'],
   },
   ukOffice: {
     label: 'United Kingdom Correspondence Office',
