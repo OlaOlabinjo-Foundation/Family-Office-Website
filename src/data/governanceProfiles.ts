@@ -70,9 +70,10 @@ export const governanceProfiles: GovernanceProfile[] = [
   {
     id: 'ajibola-asolo',
     name: 'Dr Ajibola Asolo',
-    role: 'Legal & Governance Adviser',
+    role: 'Committee Member',
     category: 'Committee',
     summary:
       'A Nigerian lawyer and financial markets specialist who provides legal and governance support to the Family Office.',
+    // TODO: Replace initials avatar with Dr Ajibola Asolo's headshot at /images/team/ajibola-asolo.jpg.
   },
 ]
