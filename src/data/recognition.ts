@@ -65,8 +65,8 @@ export const recognitionCategories: RecognitionCategory[] = [
     title: 'Notable Career Milestones',
     items: [
       {
-        title: 'US$50 Million Gas Conversion Project',
-        description: 'Structured financing — first carbon credit qualifying project in Nigeria',
+        title: 'US$750 Million Gas Conversion Financing',
+        description: 'Helped raise structured financing — first carbon credit qualifying project in Nigeria',
       },
       {
         title: 'Heritage Bank Plc',
@@ -74,7 +74,7 @@ export const recognitionCategories: RecognitionCategory[] = [
       },
       {
         title: 'Skystone Capital and Investment',
-        description: 'Chief Executive Officer — investment banking and corporate finance',
+        description: 'Chief Executive Officer — Investment Banking and corporate finance',
       },
     ],
   },

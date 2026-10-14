@@ -13,7 +13,7 @@ export const pressMentions: PressMention[] = [
     source: 'Energy & Infrastructure',
     year: 'Industry milestone',
     description:
-      'Structured financing for a US$50 million gas conversion plant — recognised as the first carbon credit qualifying project in Nigeria.',
+      'Helped raise US$750 million in structured financing for a gas conversion plant — recognised as the first carbon credit qualifying project in Nigeria.',
     category: 'Industry',
   },
   {

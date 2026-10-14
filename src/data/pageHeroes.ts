@@ -25,7 +25,7 @@ export const pageHeroes: Record<string, PageHeroContent> = {
     headline: 'The Ola Olabinjo Family Office',
     title: 'Mission, Vision & Principles',
     description:
-      'An institution built to preserve wealth, protect values, and enable continuity across generations — founded on the entrepreneurial achievements of the Olabinjo family.',
+      'An institution built to preserve wealth, protect values, and enable continuity across generations — founded on the entrepreneurial achievements of the Ola Olabinjo family.',
     supportingText:
       'Professional governance and stewardship — preserving wealth, protecting values, and supporting future generations.',
     highlights: [
@@ -82,7 +82,7 @@ export const pageHeroes: Record<string, PageHeroContent> = {
     description:
       'Frameworks ensuring family values, leadership, and purpose endure across generations — including succession planning, family constitution, and next-generation development.',
     supportingText:
-      'Structured programmes prepare emerging family leaders while preserving the principles that define the Olabinjo legacy.',
+      'Structured programmes prepare emerging family leaders while preserving the principles that define the Ola Olabinjo legacy.',
     highlights: [
       'Succession framework',
       'Family constitution',

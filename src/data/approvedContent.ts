@@ -8,19 +8,19 @@ export const chairman = {
   title: 'Founder and Chairman',
   subtitle: 'Ola Olabinjo Family Office',
   established: '2026',
-  biography: `Otunba Olasunkanmi Sakirudeen Olabinjo is a distinguished investment banking executive, entrepreneur, investor, and business leader with over twenty seven years of experience across investment banking, wholesale banking, corporate banking, treasury management, operations, and risk management in Sub Saharan Africa.
+  biography: `Otunba Olasunkanmi Sakirudeen Olabinjo is a distinguished Investment Banking executive, entrepreneur, investor, and business leader with over twenty-seven years of experience across Investment Banking, Wholesale Banking, Corporate Banking, treasury management, operations, and risk management in Sub-Saharan Africa.
 
 He is the Founder and Chairman of the Ola Olabinjo Family Office and currently serves as the Chief Executive Officer of Skystone Capital and Investment. Throughout his career, he has built a reputation for strategic leadership, financial innovation, and a strong commitment to creating sustainable value for businesses, investors, and communities.
 
 Prior to joining Skystone Capital and Investment, Otunba Olabinjo served as Executive Director at Heritage Bank Plc, where he oversaw key regional and business portfolios. He previously held senior leadership positions at First City Monument Bank (FCMB) and Skye Bank, serving at various times as Head of Corporate Banking and Commercial Banking. Earlier in his career, he was Acting Managing Director and Chief Executive Officer of Law Union and Rock Insurance following its acquisition by Prudent Bank. He also served as Head of the Public Sector Group at Prudent Bank, leading initiatives that supported state governments in strengthening revenue generation and improving internally generated revenue frameworks.
 
-Over the course of his career, Otunba Olabinjo has advised, structured, and arranged financing for major infrastructure and development projects across the oil and gas, power, telecommunications, and consumer goods sectors. Among his notable achievements was the structuring of a US$50 million gas conversion plant project, recognized as the first carbon credit qualifying project in Nigeria. He also played a significant role in providing debt financing solutions during the divestment programmes of Shell and other international oil companies and was a pioneer in reserve based lending structures that supported marginal field acquisition and development within Nigeria's energy sector.
+Over the course of his career, Otunba Olabinjo has advised, structured, and arranged financing for major infrastructure and development projects across the oil and gas, power, telecommunications, and consumer goods sectors. Among his notable achievements was helping to raise US$750 million in structured financing for a gas conversion plant project, recognised as the first carbon credit qualifying project in Nigeria. He also played a significant role in providing debt financing solutions during the divestment programmes of Shell and other international oil companies and was a pioneer in reserve-based lending structures that supported marginal field acquisition and development within Nigeria's energy sector.
 
-Beyond executive leadership, he serves on the boards of several organisations. He is a Non Executive Director of Tulcan Energy and a Director of Treten Networks, a leading cybersecurity company operating across Africa and the United Kingdom. He is also a member of the Presidential Advisory Council on Code Red, supporting environmental sustainability initiatives. Previously, he served as a Non Executive Director of IHS Towers.
+Beyond executive leadership, he serves on the boards of several organisations. He is a Non-Executive Director of Tulcan Energy and a Director of Treten Networks, a leading cybersecurity company operating across Africa and the United Kingdom. He is also a member of the Presidential Advisory Council on Code Red, supporting environmental sustainability initiatives. Previously, he served as a Non-Executive Director of IHS Towers.
 
-Otunba Olabinjo holds a Bachelor's Degree in Economics from Obafemi Awolowo University, Ile Ife, a Master's Degree in Economics from Lagos State University, and an MBA from Bangor University in the United Kingdom. He is an Associate of the Chartered Institute of Bankers (England and Wales), a Fellow of the Institute of Credit Administration, and a member of the Institute of Directors, London. He has also completed executive programmes in leadership and corporate governance at globally renowned institutions, including Kellogg School of Management and The Wharton School.
+Otunba Olabinjo holds a bachelor's degree in Economics from Obafemi Awolowo University, Ile-Ife, a master's degree in Economics from Lagos State University, and an MBA from Bangor University in the United Kingdom. He is an Associate of the Chartered Institute of Bankers (England and Wales), a Fellow of the Institute of Credit Administration, and a member of the Institute of Directors, London. He has also completed executive programmes in leadership and corporate governance at globally renowned institutions, including Kellogg School of Management and The Wharton School.
 
-Guided by strong Christian values and a deep belief in stewardship, Otunba Olabinjo remains committed to building institutions, preserving wealth, developing future generations, and creating a legacy founded on integrity, service, and long term impact.`,
+Guided by strong Christian values and a deep belief in stewardship, Otunba Olabinjo remains committed to building institutions, preserving wealth, developing future generations, and creating a legacy founded on integrity, service, and long-term impact.`,
   quote:
     'Our family office exists not merely to manage wealth, but to steward a legacy — one that honours our heritage, upholds the highest standards of governance, and creates enduring value for generations yet unborn.',
 }
@@ -28,7 +28,7 @@ Guided by strong Christian values and a deep belief in stewardship, Otunba Olabi
 export const foundingHistory = {
   intro: `The Ola Olabinjo Family Office was established in 2026 as the culmination of decades of disciplined wealth creation, responsible stewardship, and visionary leadership by Otunba Olasunkanmi Sakirudeen Olabinjo.
 
-Over a distinguished career spanning more than twenty seven years in banking, investment management, corporate finance, and business leadership, Otunba Olabinjo successfully built a diversified portfolio of investments, business interests, and strategic assets. Throughout this journey, he remained guided by principles of integrity, prudence, faith, and long term thinking.
+Over a distinguished career spanning more than twenty-seven years in Banking, investment management, corporate finance, and business leadership, Otunba Olabinjo successfully built a diversified portfolio of investments, business interests, and strategic assets. Throughout this journey, he remained guided by principles of integrity, prudence, faith, and long-term thinking.
 
 As the family's assets and responsibilities expanded across multiple sectors and jurisdictions, it became increasingly important to create a formal structure that would preserve wealth, strengthen governance, support future generations, and protect the family's values and legacy.`,
   purpose: `The establishment of the Ola Olabinjo Family Office represents a deliberate transition from individual asset ownership to institutional stewardship. It was founded to provide a structured framework for managing family affairs, coordinating investments, preserving assets, supporting succession planning, advancing philanthropy, and fostering family unity.
@@ -48,19 +48,19 @@ export const foundingTimeline: TimelineEntry[] = [
     period: '1980s – 1990s',
     title: 'Foundation Years',
     description:
-      'Beginning of Otunba Ola Olabinjo\'s professional and entrepreneurial journey, laying the foundations for a career in banking, finance, and business leadership.',
+      'Beginning of Otunba Ola Olabinjo\'s professional and entrepreneurial journey, laying the foundations for a career in Banking, finance, and business leadership.',
   },
   {
     period: '1990s – 2020s',
     title: 'Leadership in Financial Services',
     description:
-      'Leadership roles across investment banking, corporate banking, insurance, treasury, and financial services. Participation in major financing, infrastructure, energy, and corporate development projects across Nigeria and Sub Saharan Africa.',
+      'Leadership roles across Investment Banking, Corporate Banking, insurance, treasury, and financial services. Participation in major financing, infrastructure, energy, and corporate development projects across Nigeria and Sub-Saharan Africa.',
   },
   {
     period: '2000 – 2025',
     title: 'Wealth Creation and Expansion',
     description:
-      'Progressive acquisition and development of business interests, investment assets, real estate holdings, and strategic partnerships, creating the foundation for long term family wealth.',
+      'Progressive acquisition and development of business interests, investment assets, real estate holdings, and strategic partnerships, creating the foundation for long-term family wealth.',
   },
   {
     period: '2010 – 2025',
@@ -90,19 +90,19 @@ export const foundingTimeline: TimelineEntry[] = [
     period: '2026 and Beyond',
     title: 'Future Generations',
     description:
-      'Implementation of family governance frameworks, succession structures, investment oversight processes, leadership development initiatives, and legacy preservation programmes designed to serve future generations of the Olabinjo Family.',
+      'Implementation of family governance frameworks, succession structures, investment oversight processes, leadership development initiatives, and legacy preservation programmes designed to serve future generations of the Ola Olabinjo family.',
   },
 ]
 
 export const investmentPolicy = {
-  philosophy: `The Ola Olabinjo Family Office exists to preserve and grow family capital across generations through disciplined stewardship, prudent risk management, and long term investment thinking.
+  philosophy: `The Ola Olabinjo Family Office exists to preserve and grow family capital across generations through disciplined stewardship, prudent risk management, and long-term investment thinking.
 
 We believe that wealth should be managed with patience, responsibility, and purpose. Our investment approach is designed not only to generate sustainable returns but also to protect family capital, support future generations, and create positive economic and social impact.
 
-Investment decisions are guided by a long term perspective rather than short term market movements. We seek opportunities that demonstrate strong fundamentals, resilient business models, capable leadership, and the potential to create enduring value.`,
+Investment decisions are guided by a long-term perspective rather than short-term market movements. We seek opportunities that demonstrate strong fundamentals, resilient business models, capable leadership, and the potential to create enduring value.`,
   objectives: [
     'Preserve family wealth across generations.',
-    'Generate sustainable long term growth in capital.',
+    'Generate sustainable long-term growth in capital.',
     'Maintain appropriate liquidity to support family obligations and strategic opportunities.',
     'Protect assets against inflation, economic volatility, and currency risk.',
     'Support intergenerational wealth transfer and succession planning.',
@@ -115,9 +115,9 @@ Investment decisions are guided by a long term perspective rather than short ter
         'We view wealth as a responsibility entrusted to us for the benefit of current and future generations.',
     },
     {
-      title: 'Long Term Orientation',
+      title: 'Long-Term Orientation',
       description:
-        'We favour investments capable of delivering value over many years rather than pursuing speculative short term gains.',
+        'We favour investments capable of delivering value over many years rather than pursuing speculative short-term gains.',
     },
     {
       title: 'Diversification',
@@ -143,18 +143,18 @@ Investment decisions are guided by a long term perspective rather than short ter
   assetClasses: [
     'Public and private equities',
     'Fixed income and cash instruments',
-    'Real estate and property related investments',
+    'Real estate and property-related investments',
     'Infrastructure and alternative investments',
     'Private businesses and strategic opportunities',
     'Venture and growth capital opportunities',
-    'Impact and sustainability focused investments',
+    'Impact- and sustainability-focused investments',
   ],
   governance: `The Family Office maintains a formal governance framework to oversee investment activities. Decisions are guided by established policies, professional advice, independent review where appropriate, and regular performance monitoring.
 
-The Family Office continuously evaluates investment opportunities in line with its objectives, risk tolerance, and long term strategic vision.`,
+The Family Office continuously evaluates investment opportunities in line with its objectives, risk tolerance, and long-term strategic vision.`,
   legacy: `Our investment strategy extends beyond financial returns. We seek to build a lasting legacy founded on responsible stewardship, family continuity, and meaningful impact.
 
-Every investment decision is considered through the lens of sustainability, resilience, and the long term interests of future generations.`,
+Every investment decision is considered through the lens of sustainability, resilience, and the long-term interests of future generations.`,
 }
 
 export interface Committee {
@@ -217,7 +217,7 @@ export const leadershipStructure = {
     ],
   },
   chairmanNote:
-    'The Chairman serves as an ex officio member of all committees and retains ultimate responsibility for governance, stewardship, succession, family continuity, and preservation of the Olabinjo family legacy.',
+    'The Chairman serves as an ex officio member of all committees and retains ultimate responsibility for governance, stewardship, succession, family continuity, and preservation of the Ola Olabinjo family legacy.',
 }
 
 export const foundationRelationship = {
@@ -228,8 +228,8 @@ The Family Office exists to create, preserve, protect, and transfer wealth acros
 Together, they reflect the family's belief that wealth carries both privilege and responsibility.`,
   roles: `The Family Office serves as the economic engine of the family's legacy, while the Foundation serves as the social impact vehicle through which that legacy is expressed in society.
 
-A fundamental principle of the Olabinjo Family is that financial success should not exist solely for private benefit. Wealth should also be a force for good, creating opportunities and improving the lives of others.`,
-  allocation: `In recognition of this commitment, the Family Office has adopted a long term policy of allocating ten percent (10%) of annual distributable profits from Family Office activities to support the work of the Ola Olabinjo Foundation.
+A fundamental principle of the Ola Olabinjo family is that financial success should not exist solely for private benefit. Wealth should also be a force for good, creating opportunities and improving the lives of others.`,
+  allocation: `In recognition of this commitment, the Ola Olabinjo Family Office has adopted a long-term policy of allocating ten percent (10%) of annual distributable profits from Family Office activities to support the work of the Ola Olabinjo Foundation.
 
 These funds are dedicated to advancing charitable, educational, humanitarian, community development, youth empowerment, and social impact initiatives in alignment with the values and objectives of the family.`,
   independence: `The Foundation operates independently within its own governance framework, ensuring accountability, transparency, and effective stewardship of resources entrusted to it.`,
