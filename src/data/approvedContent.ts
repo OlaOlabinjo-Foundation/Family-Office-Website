@@ -8,15 +8,15 @@ export const chairman = {
   title: 'Founder and Chairman',
   subtitle: 'Ola Olabinjo Family Office',
   established: '2026',
-  biography: `Otunba Olasunkanmi Sakirudeen Olabinjo is a distinguished Investment Banking executive, entrepreneur, investor, and business leader with over twenty-seven years of experience across Investment Banking, Wholesale Banking, Corporate Banking, treasury management, operations, and risk management in Sub-Saharan Africa.
+  biography: `Otunba Olasunkanmi Sakirudeen Olabinjo is a distinguished Investment Banking executive, entrepreneur, investor, and business leader with over thirty-five years of experience across Investment Banking, Wholesale Banking, Corporate Banking, treasury management, operations, and risk management in Sub-Saharan Africa.
 
-He is the Founder and Chairman of the Ola Olabinjo Family Office and currently serves as the Chief Executive Officer of Skystone Capital and Investment. Throughout his career, he has built a reputation for strategic leadership, financial innovation, and a strong commitment to creating sustainable value for businesses, investors, and communities.
+He is the Founder and Chairman of the Ola Olabinjo Family Office and the Founder, Managing Director and Chief Executive Officer of Skystone Finance Company Limited, a non-bank financial institution licensed and regulated by the Central Bank of Nigeria. Throughout his career, he has built a reputation for strategic leadership, financial innovation, and a strong commitment to creating sustainable value for businesses, investors, and communities.
 
-Prior to joining Skystone Capital and Investment, Otunba Olabinjo served as Executive Director at Heritage Bank Plc, where he oversaw key regional and business portfolios. He previously held senior leadership positions at First City Monument Bank (FCMB) and Skye Bank, serving at various times as Head of Corporate Banking and Commercial Banking. Earlier in his career, he was Acting Managing Director and Chief Executive Officer of Law Union and Rock Insurance following its acquisition by Prudent Bank. He also served as Head of the Public Sector Group at Prudent Bank, leading initiatives that supported state governments in strengthening revenue generation and improving internally generated revenue frameworks.
+Before founding Skystone in 2017, Otunba Olabinjo served as Executive Director at Heritage Bank, with responsibility first for the Abuja and Northern Region and later for Lagos, South-West and Corporate Banking. He previously held senior leadership positions at First City Monument Bank (FCMB) and Skye Bank, serving at various times as Head of Corporate Banking and Commercial Banking. Earlier in his career, he was Acting Managing Director and Chief Executive Officer of Law Union and Rock Insurance following its acquisition by Prudent Bank. He also served as Head of the Public Sector Group at Prudent Bank, leading initiatives that supported state governments in strengthening revenue generation and improving internally generated revenue frameworks.
 
-Over the course of his career, Otunba Olabinjo has advised, structured, and arranged financing for major infrastructure and development projects across the oil and gas, power, telecommunications, and consumer goods sectors. Among his notable achievements was the structuring of a US$750,000 gas conversion plant project, recognised as the first carbon credit qualifying project in Nigeria. He also played a significant role in providing debt financing solutions during the divestment programmes of Shell and other international oil companies and was a pioneer in reserve-based lending structures that supported marginal field acquisition and development within Nigeria's energy sector.
+Over the course of his career, Otunba Olabinjo has advised, structured, and arranged financing for major infrastructure and development projects across the oil and gas, power, telecommunications, and consumer goods sectors. Among his notable achievements was the structuring of financing for a US$50 million gas conversion plant, recognised as the first carbon credit qualifying project in Nigeria. He led the team that structured the take-off funding for MainOne, Nigeria's first privately owned submarine cable, played a significant role in providing debt financing solutions during the divestment programmes of Shell and other international oil companies, and was a pioneer in reserve-based lending structures that supported marginal field acquisition and development within Nigeria's energy sector.
 
-Beyond executive leadership, he serves on the boards of several organisations. He is a Non-Executive Director of Tulcan Energy, an oil exploration company with offices across Africa, the Middle East, and Europe. He also serves on the board of Harvestfield Limited, the largest agrochemical company in Sub-Saharan Africa, and is a Non-Executive Director of Fagbem Limited, a major downstream oil and gas company. He is a Director of Treten Networks, a leading cybersecurity company operating across Africa and the United Kingdom, and a member of the Presidential Advisory Council on Code Red, supporting environmental sustainability initiatives. Previously, he served as a Non-Executive Director of IHS Towers.
+Beyond executive leadership, he serves on the boards of several organisations. He is Chairman of Treten Networks, a cybersecurity and telecommunications infrastructure company operating across Africa and the United Kingdom, and Chairman of Imoniyame Holdings, a rubber processing and export business. He is a Non-Executive Director of Tulcan Energy, an oil exploration company with offices across Africa, the Middle East, and Europe, and of Fatgbems Petroleum, a downstream oil and gas company. He also serves on the board of Harvestfield Limited, an agrochemical company, and is a member of the Presidential Advisory Council on Code Red, supporting environmental sustainability initiatives. In 2026 he joined the Global Advisory Council of the Commonwealth Enterprise and Investment Council (CWEIC). He previously served as a Non-Executive Director of IHS Towers, as an Alternate Director of MainOne Cable Company, and as a member of the Board Reconciliation Committee of Afreximbank.
 
 Otunba Olabinjo holds a bachelor's degree in Economics from Obafemi Awolowo University, Ile-Ife, a master's degree in Economics from Lagos State University, and an MBA from Bangor University in the United Kingdom. He is a Fellow of the Chartered Institute of Bankers of Nigeria, an Associate of the Chartered Institute of Bankers (England and Wales), a Fellow of the Institute of Credit Administration, and a member of the Institute of Directors, London. He has also completed executive programmes in leadership and corporate governance at globally renowned institutions, including Kellogg School of Management and The Wharton School.
 
@@ -28,7 +28,7 @@ Guided by strong Christian values and a deep belief in stewardship, Otunba Olabi
 export const foundingHistory = {
   intro: `The Ola Olabinjo Family Office was established in 2026 as the culmination of decades of disciplined wealth creation, responsible stewardship, and visionary leadership by Otunba Olasunkanmi Sakirudeen Olabinjo.
 
-Over a distinguished career spanning more than twenty-seven years in Banking, investment management, corporate finance, and business leadership, Otunba Olabinjo successfully built a diversified portfolio of investments, business interests, and strategic assets. Throughout this journey, he remained guided by principles of integrity, prudence, faith, and long-term thinking.
+Over a distinguished career spanning more than thirty-five years in Banking, investment management, corporate finance, and business leadership, Otunba Olabinjo successfully built a diversified portfolio of investments, business interests, and strategic assets. Throughout this journey, he remained guided by principles of integrity, prudence, faith, and long-term thinking.
 
 As the family's assets and responsibilities expanded across multiple sectors and jurisdictions, it became increasingly important to create a formal structure that would preserve wealth, strengthen governance, support future generations, and protect the family's values and legacy.`,
   purpose: `The establishment of the Ola Olabinjo Family Office represents a deliberate transition from individual asset ownership to institutional stewardship. It was founded to provide a structured framework for managing family affairs, coordinating investments, preserving assets, supporting succession planning, advancing philanthropy, and fostering family unity.
@@ -245,17 +245,17 @@ These funds are dedicated to advancing charitable, educational, humanitarian, co
 
 export const familyOfficeContact = {
   jurisdiction:
-    'The Ola Olabinjo Family Office accepts secure professional correspondence and maintains registered correspondence offices in Nigeria and the United Kingdom.',
+    'The Ola Olabinjo Family Office accepts secure professional correspondence and corresponds from Lagos and London. Postal details are provided to verified counterparties on request.',
   email: 'enquiries@olaolabinjo.com',
   responseNote:
     'Enquiries are reviewed by the family office team and responded to within five business days.',
   nigeriaOffice: {
-    label: 'Nigeria Correspondence Office',
-    lines: ['6 Saro Close', 'Off Karimu Ikotun', 'Lagos State', 'Nigeria'],
+    label: 'Nigeria',
+    lines: ['Lagos, Nigeria'],
   },
   ukOffice: {
-    label: 'United Kingdom Correspondence Office',
-    lines: ['Flat 14, Christopher Court', '90 Great North Way', 'London NW4 1HE', 'United Kingdom'],
+    label: 'United Kingdom',
+    lines: ['London, United Kingdom'],
   },
   routingNote:
     'Private banks, investment partners, legal advisers, auditors, and institutional counterparties.',
@@ -264,12 +264,12 @@ export const familyOfficeContact = {
 export const foundationContact = {
   jurisdiction: `The Ola Olabinjo Foundation operates as an independent charitable and philanthropic organisation committed to advancing sustainable social impact, community development, education, and humanitarian initiatives. The Foundation maintains operational presence in Nigeria and the United Kingdom.`,
   nigeriaOffice: {
-    label: 'Nigeria Office',
-    lines: ['6 Saro Close', 'Off Karimu Ikotun', 'Lagos State', 'Nigeria'],
+    label: 'Nigeria',
+    lines: ['Lagos, Nigeria'],
   },
   ukOffice: {
-    label: 'United Kingdom Correspondence Office',
-    lines: ['Flat 14, Christopher Court', '90 Great North Way', 'London NW4 1HE', 'United Kingdom'],
+    label: 'United Kingdom',
+    lines: ['London, United Kingdom'],
   },
   phone: '+234 805 332 7389',
   email: 'info@theolaolabinjofoundation.org',

@@ -140,7 +140,7 @@ export function useHeroAnimation(heroRef: Ref<HTMLElement | null>) {
         '-=0.5',
       )
       .from(
-        heroRef.value.querySelector('[data-hero="motto-yoruba"]'),
+        heroRef.value.querySelector('[data-hero="motto-yoruba"]') ?? [],
         { opacity: 0, y: 16, duration: 0.8 },
         '-=0.45',
       )

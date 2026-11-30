@@ -1,7 +1,3 @@
-<script setup lang="ts">
-import { familyMotto } from '@/data/approvedContent'
-</script>
-
 <template>
   <section
     class="relative overflow-hidden border-y border-border bg-parchment py-14 md:py-20"
@@ -25,11 +21,8 @@ import { familyMotto } from '@/data/approvedContent'
         An institution built for generations.
       </h2>
       <p class="body-large reveal-hidden mx-auto mt-6 max-w-2xl">
-        Board-governed stewardship rooted in African heritage and global institutional standards —
-        where people, purpose, and legacy come before display.
-      </p>
-      <p class="reveal-hidden mx-auto mt-8 max-w-xl font-serif text-lg italic text-charcoal/85 md:text-xl">
-        "{{ familyMotto }}"
+        Built for continuity rather than display: people, purpose and values come first, and wealth
+        serves them across generations.
       </p>
     </div>
   </section>

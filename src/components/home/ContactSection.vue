@@ -277,8 +277,8 @@ const {
                 {{ site.contactEmail }}.
               </p>
               <p v-else-if="usesFormSubmit" class="text-xs text-stone">
-                Enquiries are delivered securely to {{ site.contactEmail }} via encrypted
-                submission. Configure Formspree in production for institutional delivery.
+                Enquiries are delivered securely to the family office team at
+                {{ site.contactEmail }}.
               </p>
             </div>
           </form>

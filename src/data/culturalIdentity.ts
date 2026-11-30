@@ -4,13 +4,15 @@ export const culturalIdentity = {
   differentiation:
     'Board-governed stewardship rooted in African heritage and global institutional standards — legacy architecture, not wealth management.',
   /** Yoruba rendering of the family motto (Honouring God. Serving Mankind. Preserving Legacy.) */
-  yorubaMotto: 'Ka fi ọla fun Ọlọrun. Ka sin awọn eniyan. Ka pa aṣa atilẹyin.',
+  // Hidden pending native-speaker review: without tone marks 'sin' can read as 'bury' rather than 'serve' (sìn),
+  // and 'aṣa atilẹyin' does not clearly mean 'legacy'. Previous text: 'Ka fi ọla fun Ọlọrun. Ka sin awọn eniyan. Ka pa aṣa atilẹyin.'
+  yorubaMotto: '',
   yorubaMottoLabel: 'Yorùbá',
 }
 
 export const institutionalProof = [
   {
-    value: '27+',
+    value: '35+',
     label: 'Years of chairman leadership',
     detail: 'Banking, investment & enterprise across Sub-Saharan Africa',
   },

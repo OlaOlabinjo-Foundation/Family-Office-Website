@@ -96,9 +96,6 @@ const { navLabel, footerLabel, tNow } = useI18n()
         <p class="text-xs text-ivory/40">
           © {{ new Date().getFullYear() }} {{ brand.name }}. {{ tNow('footer.rights', 'All rights reserved.') }}
         </p>
-        <p class="text-xs text-ivory/40">
-          {{ tNow('footer.confidential', 'Confidential — For authorised recipients only.') }}
-        </p>
       </div>
     </div>
   </footer>

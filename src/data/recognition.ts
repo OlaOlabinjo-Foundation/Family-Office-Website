@@ -14,6 +14,18 @@ export const recognitionCategories: RecognitionCategory[] = [
     title: 'Board & Advisory Appointments',
     items: [
       {
+        title: 'Treten Networks',
+        description: 'Chairman — cybersecurity and telecoms infrastructure across Africa and the United Kingdom',
+      },
+      {
+        title: 'Imoniyame Holdings',
+        description: 'Chairman — rubber processing and export',
+      },
+      {
+        title: 'Commonwealth Enterprise and Investment Council (CWEIC)',
+        description: 'Member, Global Advisory Council (2026)',
+      },
+      {
         title: 'Tulcan Energy',
         description:
           'Non-Executive Director — oil exploration company with offices across Africa, the Middle East, and Europe',
@@ -21,15 +33,11 @@ export const recognitionCategories: RecognitionCategory[] = [
       {
         title: 'Harvestfield Limited',
         description:
-          'Board member — the largest agrochemical company in Sub-Saharan Africa',
+          'Board member — agrochemicals',
       },
       {
-        title: 'Fagbem Limited',
-        description: 'Non-Executive Director — major downstream oil and gas company',
-      },
-      {
-        title: 'Treten Networks',
-        description: 'Director — cybersecurity across Africa and the United Kingdom',
+        title: 'Fatgbems Petroleum',
+        description: 'Non-Executive Director — downstream oil and gas',
       },
       {
         title: 'Presidential Advisory Council on Code Red',
@@ -38,6 +46,14 @@ export const recognitionCategories: RecognitionCategory[] = [
       {
         title: 'IHS Towers',
         description: 'Former Non-Executive Director',
+      },
+      {
+        title: 'MainOne Cable Company',
+        description: 'Former Alternate Director',
+      },
+      {
+        title: 'Afreximbank',
+        description: 'Former member, Board Reconciliation Committee',
       },
     ],
   },
@@ -79,17 +95,22 @@ export const recognitionCategories: RecognitionCategory[] = [
     title: 'Notable Career Milestones',
     items: [
       {
-        title: 'US$750,000 Gas Conversion Plant',
+        title: 'US$50 Million Gas Conversion Plant',
         description:
-          'Structured the first carbon credit qualifying gas conversion plant project in Nigeria',
+          'Structured financing for the first carbon credit qualifying project in Nigeria',
       },
       {
-        title: 'Heritage Bank Plc',
-        description: 'Former Executive Director — regional and business portfolio oversight',
+        title: 'MainOne Take-off Funding',
+        description:
+          "Led the team that structured the take-off funding for Nigeria's first privately owned submarine cable",
       },
       {
-        title: 'Skystone Capital and Investment',
-        description: 'Chief Executive Officer — Investment Banking and corporate finance',
+        title: 'Heritage Bank',
+        description: 'Former Executive Director — Abuja and Northern Region; Lagos, South-West and Corporate Banking',
+      },
+      {
+        title: 'Skystone Finance Company Limited',
+        description: 'Founder, Managing Director and CEO — CBN-licensed finance company, founded 2017',
       },
     ],
   },

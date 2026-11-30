@@ -100,12 +100,11 @@ export const whatWeDo = [
 
 export const governanceStructure = [
   { level: 1, title: 'Family Principals', role: 'Ultimate authority and values custodians' },
-  { level: 2, title: 'Chairman', role: 'Strategic leadership and board direction' },
-  { level: 3, title: 'Board of Trustees', role: 'Fiduciary oversight and policy approval' },
-  { level: 4, title: 'Committees', role: 'Investment, Audit, Risk, and Succession' },
-  { level: 5, title: 'Family Office Lead', role: 'Executive coordination and delivery' },
-  { level: 6, title: 'Functional Leaders', role: 'Investment, Property, Treasury, Legal' },
-  { level: 7, title: 'Operations', role: 'Day-to-day execution and reporting' },
+  { level: 2, title: 'Board of Trustees', role: 'Chaired by the Founder and Chairman; fiduciary oversight and policy approval' },
+  { level: 3, title: 'Committees', role: 'Investment, Audit, Risk, and Succession' },
+  { level: 4, title: 'Family Office Lead', role: 'Executive coordination and delivery' },
+  { level: 5, title: 'Functional Leaders', role: 'Investment, Property, Treasury, Legal' },
+  { level: 6, title: 'Operations', role: 'Day-to-day execution and reporting' },
 ]
 
 export const threeLinesOfDefence = [

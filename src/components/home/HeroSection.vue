@@ -98,6 +98,7 @@ const heroMotto = computed(() =>
       </p>
 
       <p
+        v-if="culturalIdentity.yorubaMotto"
         data-hero="motto-yoruba"
         class="mx-auto mt-3 max-w-xl font-serif text-base italic text-ivory/45"
         :lang="'yo'"
